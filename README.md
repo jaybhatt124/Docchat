@@ -1,4 +1,4 @@
-# Document Q&A Chatbot — Flask + HTML/CSS/JS version
+# Document Q&A Chatbot — Flask + HTML/CSS/JS version 1.0.0
 
 Flask backend with a custom HTML/CSS/JS front end called **Marginal**.
 
